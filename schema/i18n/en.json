@@ -1,0 +1,6 @@
+{
+  "plugin.netcupv1-dns.name": "Netcup v1",
+  "plugin.netcupv1-dns.description": "ACME DNS-01 via Netcup v1.",
+  "plugin.netcupv1-dns.access.apiKey": "API key",
+  "plugin.netcupv1-dns.config.httpTimeout": "API request timeout in seconds"
+}

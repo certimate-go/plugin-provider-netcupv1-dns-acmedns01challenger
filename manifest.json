@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "netcupv1-dns",
+  "access_provider_type": "netcupv1-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "netcupv1-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.netcupv1-dns.name",
+  "description": "ACME DNS-01 via Netcup v1."
+}

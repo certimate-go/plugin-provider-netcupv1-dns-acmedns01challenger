@@ -1,0 +1,6 @@
+{
+  "plugin.netcupv1-dns.name": "Netcup v1",
+  "plugin.netcupv1-dns.description": "通过 Netcup v1 完成 ACME DNS-01 验证。",
+  "plugin.netcupv1-dns.access.apiKey": "API 密钥",
+  "plugin.netcupv1-dns.config.httpTimeout": "HTTP 超时"
+}

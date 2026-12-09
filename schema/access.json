@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "netcupv1-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.netcupv1-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
